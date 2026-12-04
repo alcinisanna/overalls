@@ -5,7 +5,7 @@
 [![nixos machine tests](https://github.com/ghuntley/overalls/actions/workflows/nixos-machine-tests.yml/badge.svg)](https://github.com/ghuntley/overalls/actions/workflows/nixos-machine-tests.yml)
 [![project glasswing oss scanner](https://github.com/ghuntley/overalls/actions/workflows/oss-scanner.yml/badge.svg)](https://github.com/ghuntley/overalls/actions/workflows/oss-scanner.yml)
 
-# Overalls
+# Overalls V2
 
 **An AI-first developer platform that you own.**
 
